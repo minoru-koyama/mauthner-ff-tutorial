@@ -1,0 +1,11 @@
+[project]
+name = "mauthner-ff-tutorial"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.6.0",
+]
+
+[tool.uv]
+required-version = ">=0.13.0"
